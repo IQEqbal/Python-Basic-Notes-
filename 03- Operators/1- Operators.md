@@ -22,14 +22,36 @@
 
 ### Logical operators
 
+| operators |                                                               |
+| --------- | ------------------------------------------------------------- |
+| and       | first check left side if it is false doesn't check right side |
+| or        |                                                               |
+| not       |                                                               |
+##### EX-1
+```python
+yesno = input('Enter Yes or No:')
+if yesno[0] == 'Y' and len(yesno) > 0:
+   print('Yes!')
+```
+> if user just insert `enter`
+```
+  File "c:\Users\Iqbal\Desktop\Coding\Python codes\app.py", line 2, in <module>
+    if yesno[0] == 'Y' and len(yesno) > 0:
+       ~~~~~^^^
+IndexError: string index out of range
+```
 
-| operators | name |
-| --------- | ---- |
-| and       |      |
-| or        |      |
-| not       |      |
+##### EX-2
+```python
+yesno = input('Enter Yes or No:')
+if len(yesno) > 0 and yesno[0] == 'Y':
+   print('Yes!')
+```
+> if user just insert `enter` doesn't raise any error
+
+
+
 ### identity operators
-
 
 | operator | usage                            |
 | -------- | -------------------------------- |
