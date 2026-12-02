@@ -63,7 +63,7 @@ print(id(x))
 2501390677888
 2501390677888
 ```
-##### ii- `+`
+##### ii- `+` 
 ```python
 x = [1,2,3]
 print(id(x))
@@ -84,17 +84,40 @@ print(id(x))
 
 ## `+` Concatenation `*` Repetition
 
-#### concatenation 
+### Concatenation 
+
+`a = a + b`
+> it is not concatenation `a += b`
+
+##### EX-1
 ```python
-print([1,2] + [3,4])
+print([1,2] + [3,4])   # [1,2,3,4]
+```
+
+##### EX-2
+```python
+lst = []
+lst += "eqbal" 
+print(lst)
 ```
 
 ```
-[1, 2, 3, 4]
+['e', 'q', 'b', 'a', 'l']
+```
+
+##### EX-3
+```python
+lst = []
+lst = lst + "eqbal" 
+print(lst)
+```
+
+```
+TypeError: can only concatenate list (not "str") to list
 ```
 
 
-#### repetition
+### Repetition
 ```python
 print([0] * 4)
 print([1,2] * 4)
