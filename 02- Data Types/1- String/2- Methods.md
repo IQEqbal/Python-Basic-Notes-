@@ -30,7 +30,7 @@ name --------> AHMAD
 | find    | item          | index  | Returns the index of item                                                                                    |
 | index   | item          | index  | Returns the leftmost index where the substring item is found and causes a runtime error if item is not found |
 | replace | old, new      | --     | Replaces all occurrences of old substring with new                                                           |
-| split   | separator     | --     | turns first letter of each word to uppercase                                                                 |
+| split   | separator     | list   | turns first letter of each word to uppercase                                                                 |
 | join    | list          | --     | turns a str to a list  `separator.join(list)`                                                                |
 | count   | item          | number | Returns the number of occurrences of item                                                                    |
 | format  | substitutions | --     | Works like format specifiers in C language                                                                   |
