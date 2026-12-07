@@ -52,11 +52,13 @@ if len(yesno) > 0 and yesno[0] == 'Y':
 
 
 ### identity operators
+it is used to check whether two variables refer to the same object 
 
 | operator | usage                            |
 | -------- | -------------------------------- |
 | is       | do tow thing refer to one object |
 | is not   |                                  |
+##### EX-1
 ```python
 a = [1,2,3]
 b = a
@@ -74,6 +76,17 @@ True
 True
 True
 False
+```
+
+##### EX-2
+```python
+x = "ABC"
+y = "ABC"
+print(x is y)
+```
+
+```
+True
 ```
 
 ### Membership operator
@@ -95,3 +108,26 @@ True
 False
 True
 ```
+
+
+```python
+b = ['q', 'u', 'i']
+z = b
+b[1] = 'i'
+z.remove('i')
+print(z)
+```
+
+
+### Ternary Operator
+
+```python
+result = x if condition else y
+```
+
+```python
+age = 20
+status = "Adult" if age => 18 else "Minor"
+```
+
+
